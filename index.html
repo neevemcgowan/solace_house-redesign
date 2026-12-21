@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A proposed Get Help for Yourself page redesign."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Get Help for Yourself | Solace House Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Site header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#main" aria-label="Solace House prototype">
+          <img
+            src="logo.webp"
+            alt="Solace House Suicide Prevention Center"
+            width="108"
+            height="108"
+          />
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <details class="nav-dropdown">
+            <summary>
+              Our Services <span aria-hidden="true" class="chevron"></span>
+            </summary>
+            <div class="dropdown-panel">
+              <button type="button" data-section="main">
+                Individual Counseling
+              </button>
+              <button type="button" data-page="Family Support">
+                Family Support
+              </button>
+              <button type="button" data-page="Suicide Bereavement Support">
+                Suicide Bereavement Support
+              </button>
+              <button type="button" data-page="Workshops">Workshops</button>
+            </div>
+          </details>
+          <details class="nav-dropdown">
+            <summary>
+              About Us <span aria-hidden="true" class="chevron"></span>
+            </summary>
+            <div class="dropdown-panel">
+              <button type="button" data-page="Our Story">Our Story</button>
+              <button type="button" data-page="Our Team">Our Team</button>
+              <button type="button" data-page="Our Impact">Our Impact</button>
+              <button type="button" data-page="Annual Reports">
+                Annual Reports
+              </button>
+            </div>
+          </details>
+          <details class="nav-dropdown">
+            <summary>
+              Get Involved <span aria-hidden="true" class="chevron"></span>
+            </summary>
+            <div class="dropdown-panel">
+              <button type="button" data-page="Events">Events</button>
+              <button type="button" data-page="Fundraise">Fundraise</button>
+              <button type="button" data-page="Volunteer">Volunteer</button>
+              <button type="button" data-page="Corporate Partnerships">
+                Corporate Partnerships
+              </button>
+            </div>
+          </details>
+          <a class="nav-action" href="#contact">Get Help</a>
+          <button class="nav-donate" type="button" data-page="Donate">
+            Donate
+          </button>
+        </nav>
+      </div>
+      <p class="nav-notice" id="nav-notice" role="status" hidden></p>
+    </header>
+
+    <main id="main">
+      <!-- Immediate support information -->
+      <section class="urgent" aria-label="Urgent support information">
+        <div class="container urgent-inner">
+          <div class="info-icon" aria-hidden="true">i</div>
+          <div>
+            <h2>Need immediate support?</h2>
+            <p>If you are in immediate danger, contact your local emergency services.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Introduction -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="eyebrow">Get help for yourself</p>
+            <h1 id="hero-title">You don't have to go through this alone.</h1>
+            <p class="hero-copy">
+              <strong>Free, confidential online counseling</strong> for individuals living in New York and New Jersey.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#contact">Request counseling</a>
+              <a class="hero-link" href="#expect">See what to expect <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <img
+            class="hero-image"
+            src="hero-support-photo.png"
+            alt="Two people sitting together in a sunlit garden, one with an arm around the other’s shoulders"
+            width="1448"
+            height="1086"
+          />
+        </div>
+      </section>
+
+      <!-- Eligibility and format -->
+      <section class="section soft-section" aria-labelledby="eligibility-title">
+        <div class="container eligibility">
+          <div class="section-heading">
+            <h2 id="eligibility-title">Who we help</h2>
+            <p>
+              Whether you are struggling with difficult feelings or have experienced a loss, you do not need to have everything figured out before reaching out.
+            </p>
+            <ul class="concerns" aria-label="Reasons to seek counseling">
+              <li>Anxiety</li>
+              <li>Depression</li>
+              <li>Suicidal thoughts</li>
+              <li>Self-harm</li>
+              <li>Grief after a suicide loss</li>
+            </ul>
+          </div>
+          <ul class="eligibility-list">
+            <li>
+              <span class="check" aria-hidden="true">✓</span>
+              <div>
+                <strong>Aged 18 and over</strong>
+                <p>Living in New York or New Jersey.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check" aria-hidden="true">✓</span>
+              <div>
+                <strong>No insurance required</strong>
+                <p>Counseling is provided free of charge.</p>
+              </div>
+            </li>
+            <li>
+              <span class="check" aria-hidden="true">✓</span>
+              <div>
+                <strong>Online appointments</strong>
+                <p>All sessions are offered through telehealth.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+
+      <!-- The original three-step redesign -->
+      <section
+        class="section container"
+        id="expect"
+        aria-labelledby="expect-title"
+      >
+        <div class="section-heading centered">
+          <h2 id="expect-title">What to Expect</h2>
+          <p>Here's what happens when you reach out to us.</p>
+        </div>
+        <ol class="steps" aria-label="Steps to getting help">
+          <li class="step">
+            <div class="symbol" aria-hidden="true">
+              <div class="circle">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M6.62 10.79a15.1 15.1 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58.1.35.02.74-.25 1.01l-2.2 2.2z"
+                  />
+                </svg>
+              </div>
+              <span class="number">1</span>
+            </div>
+            <h3>Reach out</h3>
+            <p>
+              Our team will listen, ask a few questions about what you're going through and explain the next steps.
+            </p>
+          </li>
+          <li class="step">
+            <div class="symbol" aria-hidden="true">
+              <div class="circle">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 3C6.48 3 2 6.72 2 11.3c0 2.32 1.15 4.42 3 5.93-.13 1.46-.81 2.62-2.25 3.77 2.74.18 4.65-.77 5.81-2.1 1.07.42 2.24.69 3.44.69 5.52 0 10-3.71 10-8.29S17.52 3 12 3Z"
+                  />
+                </svg>
+              </div>
+              <span class="number">2</span>
+            </div>
+            <h3>Meet your therapist</h3>
+            <p>
+              Your first appointment is an opportunity to talk about what you're
+              experiencing and explore how we can help.
+            </p>
+          </li>
+          <li class="step">
+            <div class="symbol" aria-hidden="true">
+              <div class="circle">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path
+                    fill="currentColor"
+                    d="M24 21.9 14.1 12C8.2 5.9 16.2-.4 21 4.9l3 3.1 3-3.1C31.8-.4 39.8 5.9 33.9 12L24 21.9Z"
+                  />
+                  <path
+                    d="m3 31 10-6 11 2.5c3 .7 4.1 4.4 1 5.5l-11-.5"
+                    fill="currentColor"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="m3 31 2 9 8-3 15 4 17-13c2.6-2.1.6-5.1-2-3.5l-14 8-15 0"
+                    fill="currentColor"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="m14 32.5 10.5.4a3.6 3.6 0 0 0 3.2-3"
+                    stroke="#253b76"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <span class="number">3</span>
+            </div>
+            <h3>Begin counseling</h3>
+            <p>
+              If our services are right for you, you'll work with your therapist
+              to receive support tailored to your needs.
+            </p>
+          </li>
+        </ol>
+        <ul class="assurances" aria-label="About our services">
+          <li>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 11v1a10 10 0 1 1-6-9.17" />
+              <path d="m22 4-10 10-3-3" /></svg
+            >Free of charge
+          </li>
+          <li>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 11v1a10 10 0 1 1-6-9.17" />
+              <path d="m22 4-10 10-3-3" /></svg
+            >Confidential
+          </li>
+          <li>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 11v1a10 10 0 1 1-6-9.17" />
+              <path d="m22 4-10 10-3-3" /></svg
+            >Professional support
+          </li>
+        </ul>
+
+        <div class="centered section-action">
+          <a class="button" href="#contact">Contact us to get started</a>
+        </div>
+      </section>
+
+      <!-- Native details elements work even if JavaScript is unavailable. -->
+      <section
+        class="section faq-section"
+        id="faq"
+        aria-labelledby="faq-title"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="faq-title">Frequently asked questions</h2>
+            <p>A few things you might want to know before getting started.</p>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>How much does counseling cost?</summary>
+              <p>
+                All counseling is free of charge. You do not need health
+                insurance.
+              </p>
+            </details>
+            <details>
+              <summary>How are appointments conducted?</summary>
+              <p>
+                Appointments are remote, by phone or video. You can talk with the
+                team about what works for you.
+              </p>
+            </details>
+            <details>
+              <summary>What if I've never attended therapy before?</summary>
+              <p>
+                That's okay. Your first appointment is a chance to tell your
+                therapist how you've been feeling, ask questions and learn more
+                about the process.
+              </p>
+            </details>
+            <details>
+              <summary>What happens after I reach out?</summary>
+              <p>
+                A member of the team will ask a few questions and explain the next
+                steps, including the initial assessment. The team can help you
+                understand which services may be appropriate for you.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact options are intentionally simulated. No form or phone number is used. -->
+      <section
+        class="section contact-section"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="container contact-inner">
+          <div class="section-heading centered">
+            <h2 id="contact-title">We're here when you're ready.</h2>
+            <p>Choose the way you would prefer to get in touch.</p>
+          </div>
+          <p class="demo-note" id="demo-note">
+            Contact options are inactive in this preview. For counseling, use the <a href="https://solacehouseusa.org/get-help-for-yourself">official Solace House website</a>.
+          </p>
+          <div class="contact-grid">
+            <button
+              class="button contact-button"
+              type="button"
+              data-option="New York"
+              aria-describedby="demo-note"
+            >
+              Contact New York
+            </button>
+            <button
+              class="button contact-button"
+              type="button"
+              data-option="New Jersey"
+              aria-describedby="demo-note"
+            >
+              Contact New Jersey
+            </button>
+            <button
+              class="button button-outline contact-button callback-button"
+              type="button"
+              data-option="Callback"
+              aria-describedby="demo-note"
+            >
+              Request a callback
+            </button>
+          </div>
+          <p
+            class="contact-result"
+            id="contact-result"
+            role="status"
+            aria-live="polite"
+            hidden
+          ></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>Solace House · Get Help for Yourself</p>
+      </div>
+    </footer>
+  </body>
+</html>
