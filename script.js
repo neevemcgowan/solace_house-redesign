@@ -22,11 +22,8 @@ const contactResult = document.querySelector("#contact-result");
 
 const messages = {
   "New York":
-    "In the proposed live design, this would show the New York contact options.",
   "New Jersey":
-    "In the proposed live design, this would show the New Jersey contact options.",
   Callback:
-    "In the proposed live design, this would open a callback request form. No information is collected here.",
 };
 
 contactButtons.forEach((button) => {
