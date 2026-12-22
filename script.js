@@ -20,11 +20,6 @@ if (!reducedMotion.matches && "IntersectionObserver" in window) {
 const contactButtons = document.querySelectorAll(".contact-button");
 const contactResult = document.querySelector("#contact-result");
 
-const messages = {
-  "New York":
-  "New Jersey":
-  Callback:
-};
 
 contactButtons.forEach((button) => {
   button.addEventListener("click", () => {
