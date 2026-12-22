@@ -16,21 +16,9 @@ if (!reducedMotion.matches && "IntersectionObserver" in window) {
   observer.observe(processSection.querySelector(".steps"));
 }
 
-// These buttons demonstrate the intended contact flow without collecting data.
-const contactButtons = document.querySelectorAll(".contact-button");
-const contactResult = document.querySelector("#contact-result");
-
-const messages = {
-  "New York":
-  "New Jersey":
-  Callback:
-};
-
-contactButtons.forEach((button) => {
-  button.addEventListener("click", () => {
-    contactResult.textContent = messages[button.dataset.option];
-    contactResult.hidden = false;
-  });
+// Disable unfinished contact buttons without displaying a pop-up.
+document.querySelectorAll(".contact-button").forEach((button) => {
+  button.disabled = true;
 });
 
 // Open one navigation dropdown at a time.
